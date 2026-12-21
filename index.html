@@ -24,7 +24,7 @@ html{scroll-behavior:smooth}
 .draw{stroke-dasharray:1;animation:draw linear both;animation-timeline:view();animation-range:entry 15% cover 50%}
 .drop{animation:drop linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
 }}
-@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes write{from{clip-path:inset(-30% 100% -30% -30%)}to{clip-path:inset(-30% -30% -30% -30%)}}
 @keyframes pen{0%{transform:translate(-480%,30px) rotate(-8deg)}20%{transform:translate(-370%,-10px)}40%{transform:translate(-270%,25px) rotate(6deg)}60%{transform:translate(-170%,-5px)}80%{transform:translate(-70%,20px)}100%{transform:none}}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes drop{from{opacity:0;transform:translateY(60px) rotate(-8deg)}}
