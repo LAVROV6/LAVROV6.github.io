@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolas Sawitko — Portfolio</title>
+<meta name="description" content="Nicolas Sawitko, software engineer. Backend-focused web apps, secure systems and AI products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F0E6;overflow-x:clip}
+a{color:#1F2A6B}a:hover{color:#3B4BB0}
+html{scroll-behavior:smooth}
+.paper{background-color:#F4F0E6;background-image:radial-gradient(#D6CFBE 1px,transparent 1.2px);background-size:22px 22px}
+.card{transition:transform .25s ease}.card:hover{transform:rotate(0deg) translateY(-6px)!important}
+@media (max-width:900px){.band{display:none}}
+@media (prefers-reduced-motion: no-preference){
+.ink{animation:write 2.6s cubic-bezier(.55,.1,.35,1) .2s both}
+.pen{animation:pen 2.6s cubic-bezier(.55,.1,.35,1) .2s both}
+.rise{animation:rise .9s ease 1.8s both}
+.bob{animation:bob 2.4s ease-in-out infinite}
+@supports (animation-timeline: view()){
+.write{animation:write linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.draw{stroke-dasharray:1;animation:draw linear both;animation-timeline:view();animation-range:entry 15% cover 50%}
+.drop{animation:drop linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pen{0%{transform:translate(-480%,30px) rotate(-8deg)}20%{transform:translate(-370%,-10px)}40%{transform:translate(-270%,25px) rotate(6deg)}60%{transform:translate(-170%,-5px)}80%{transform:translate(-70%,20px)}100%{transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes drop{from{opacity:0;transform:translateY(60px) rotate(-8deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+</style>
+</head>
+<body>
+<div class="paper" style="min-height: 100vh; color: #1F2A6B; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(244,240,230,0.94)">
+<nav aria-label="Main" style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="#top" style="font-family: Caveat, cursive; font-weight: 700; font-size: 34px; line-height: 1; text-decoration: none">nicolas</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 15px">
+<a href="#about" style="padding: 10px 12px; text-decoration: none; color: #3D4466">About</a>
+<a href="#process" style="padding: 10px 12px; text-decoration: none; color: #3D4466">Process</a>
+<a href="#work" style="padding: 10px 12px; text-decoration: none; color: #3D4466">Work</a>
+<a href="#contact" style="padding: 10px 12px; text-decoration: none; color: #3D4466">Contact</a>
+<a href="#contact" style="margin-left: 8px; padding: 10px 20px; background: #15151A; color: #F4F0E6; border-radius: 999px; text-decoration: none; font-weight: 600">Let's talk ↗</a>
+</div>
+</nav>
+</header>
+
+<main id="top">
+<section style="max-width: 1100px; margin: 0 auto; padding: 88px 24px 104px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; position: relative">
+<p style="margin: 0; font-family: Caveat, cursive; font-size: 30px; color: #3D4466">hi, i'm Nicolas</p>
+<div style="display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap">
+<h1 class="ink" style="margin: 0; font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: clamp(96px, 17vw, 220px); line-height: 1.05; color: #1F2A6B; padding: 0 24px">portfolio</h1>
+<svg class="pen" aria-hidden="true" width="140" height="140" viewBox="0 0 140 140" style="flex: none; margin-left: -40px; margin-top: -60px">
+<g transform="rotate(40 70 70)"><rect x="60" y="6" width="20" height="86" rx="9" fill="#1F2A6B"/><rect x="60" y="62" width="20" height="6" fill="#C9A24A"/><rect x="63" y="10" width="4" height="70" rx="2" fill="#4A57A8"/><path d="M61 92 L79 92 L70 124 Z" fill="#C9A24A"/><line x1="70" y1="100" x2="70" y2="120" stroke="#1F2A6B" stroke-width="1.5"/></g>
+</svg>
+</div>
+<p class="rise" style="margin: 8px 0 0; font-family: Caveat, cursive; font-size: clamp(30px, 3.4vw, 42px); line-height: 1.2">I build software that works, and feels good to use.</p>
+<p class="rise" style="margin: 6px 0 0; max-width: 560px; color: #4A5070">Software engineer. Web apps for real clients, secure systems and AI products, all drafted with care before a single line ships.</p>
+<div class="rise" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 28px">
+<a href="#work" style="padding: 14px 26px; background: #15151A; color: #F4F0E6; border-radius: 999px; text-decoration: none; font-weight: 600">See my work</a>
+<a href="#contact" style="padding: 14px 26px; border: 1.5px solid #1F2A6B; border-radius: 999px; text-decoration: none; font-weight: 600">Say hello</a>
+</div>
+</section>
+
+<section id="about" style="max-width: 1000px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<h2 class="write" style="margin: 0; flex: 1 1 240px; font-family: Caveat, cursive; font-size: 64px; line-height: 1; color: #1F2A6B">about me</h2>
+<div style="flex: 2 1 480px; display: flex; flex-direction: column; gap: 18px; font-size: 19px; color: #2B3155">
+<p style="margin: 0">I'm a software engineering graduate of Eastern Mediterranean University, now doing an M.S. in Software Engineering. I build backend-focused web apps: REST APIs, PostgreSQL databases, authentication and automated tests.</p>
+<p style="margin: 0">I care about clear flows, secure foundations and interfaces people actually enjoy.</p>
+<p style="margin: 4px 0 0; font-family: Caveat, cursive; font-size: 28px; color: #3D4466">full-stack web · secure systems · AI products</p>
+</div>
+</section>
+
+<section id="process" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 44px">
+<h2 class="write" style="margin: 0 auto; text-align: center; font-family: Caveat, cursive; font-size: 64px; line-height: 1; color: #1F2A6B">how I work</h2>
+<div style="display: flex; flex-direction: column; color: #1F2A6B">
+<svg class="band" aria-hidden="true" viewBox="0 0 1000 80" preserveAspectRatio="none" style="width: 100%; height: 80px; margin-bottom: -12px"><path class="draw" pathLength="1" vector-effect="non-scaling-stroke" d="M20 60 C120 10 180 10 230 50 C260 75 300 70 310 45 C320 20 290 15 285 40 C280 70 420 75 500 40 C560 15 600 20 620 50 C640 75 690 70 700 45 C710 20 680 15 675 40 C670 70 820 75 900 35 L960 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="position: relative; width: 56px; height: 56px; flex: none">
+<svg aria-hidden="true" viewBox="0 0 56 56" width="56" height="56" style="position: absolute; inset: 0"><path class="draw" pathLength="1" d="M28 4 C42 3 53 14 52 28 C51 43 40 53 27 52 C13 51 3 41 4 27 C5 14 15 5 31 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Caveat, cursive; font-size: 30px; font-weight: 700">1</span>
+</div>
+<span style="font-family: Caveat, cursive; font-size: 42px; font-weight: 700">Talk</span>
+
+</div>
+<p style="margin: 0; color: #4A5070; font-size: 16px">We start with your goals, your users and what success looks like.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="position: relative; width: 56px; height: 56px; flex: none">
+<svg aria-hidden="true" viewBox="0 0 56 56" width="56" height="56" style="position: absolute; inset: 0"><path class="draw" pathLength="1" d="M28 4 C42 3 53 14 52 28 C51 43 40 53 27 52 C13 51 3 41 4 27 C5 14 15 5 31 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Caveat, cursive; font-size: 30px; font-weight: 700">2</span>
+</div>
+<span style="font-family: Caveat, cursive; font-size: 42px; font-weight: 700">Sketch</span>
+
+</div>
+<p style="margin: 0; color: #4A5070; font-size: 16px">Flows and screens on paper first, so ideas are cheap to change.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="position: relative; width: 56px; height: 56px; flex: none">
+<svg aria-hidden="true" viewBox="0 0 56 56" width="56" height="56" style="position: absolute; inset: 0"><path class="draw" pathLength="1" d="M28 4 C42 3 53 14 52 28 C51 43 40 53 27 52 C13 51 3 41 4 27 C5 14 15 5 31 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Caveat, cursive; font-size: 30px; font-weight: 700">3</span>
+</div>
+<span style="font-family: Caveat, cursive; font-size: 42px; font-weight: 700">Build</span>
+
+</div>
+<p style="margin: 0; color: #4A5070; font-size: 16px">Clean, secure code, shared with you as it takes shape.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="position: relative; width: 56px; height: 56px; flex: none">
+<svg aria-hidden="true" viewBox="0 0 56 56" width="56" height="56" style="position: absolute; inset: 0"><path class="draw" pathLength="1" d="M28 4 C42 3 53 14 52 28 C51 43 40 53 27 52 C13 51 3 41 4 27 C5 14 15 5 31 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+<span style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: Caveat, cursive; font-size: 30px; font-weight: 700">4</span>
+</div>
+<span style="font-family: Caveat, cursive; font-size: 42px; font-weight: 700">Launch</span>
+<svg class="bob" aria-hidden="true" width="44" height="44" viewBox="0 0 44 44"><path d="M22 4 C30 10 32 20 28 30 L16 30 C12 20 14 10 22 4 Z M16 26 L10 32 L16 31 M28 26 L34 32 L28 31 M19 33 L22 40 L25 33" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</div>
+<p style="margin: 0; color: #4A5070; font-size: 16px">Shipped, tested and handed over, with support while it finds its feet.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="work" style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px">
+<h2 class="write" style="margin: 0; font-family: Caveat, cursive; font-size: 64px; line-height: 1; color: #1F2A6B">selected work</h2>
+<a href="https://github.com/LAVROV6" style="font-size: 15px; font-weight: 600">All code on GitHub →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px 28px">
+
+<a href="https://github.com/LAVROV6/GENERIC_CLINIC" class="card drop" style="display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 20px; background: #FFFDF7; border-radius: 6px; box-shadow: 0 1px 0 #E2DBC9, 0 14px 30px rgba(31,42,107,0.10); text-decoration: none; color: #1F2A6B; transform: rotate(-1.2deg)">
+<div style="aspect-ratio: 16 / 10; border-radius: 4px; background: #F2D9D0; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span style="font-family: 'Pinyon Script', cursive; font-size: 64px; color: #1F2A6B">Clinic</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 0 4px">
+<span style="font-family: Caveat, cursive; font-size: 32px; font-weight: 700; line-height: 1.1">IVF Coordination CRM</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5A607E; white-space: nowrap">Client work</span>
+</div>
+<p style="margin: 0; padding: 0 4px; font-size: 15px; color: #4A5070">CRM for IVF clinics with international "patients": appointments, flights, stays, transfers and documents, with PDF and Excel reports in French, Arabic (RTL), English and Turkish.</p>
+<p style="margin: 0; padding: 0 4px; font-family: Caveat, cursive; font-size: 21px; line-height: 1.2; color: #3D4466">React · Express · Prisma · PostgreSQL · Playwright</p>
+</a>
+
+<a href="https://github.com/LAVROV6/BRIEFWISE-AI" class="card drop" style="display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 20px; background: #FFFDF7; border-radius: 6px; box-shadow: 0 1px 0 #E2DBC9, 0 14px 30px rgba(31,42,107,0.10); text-decoration: none; color: #1F2A6B; transform: rotate(1deg)">
+<div style="aspect-ratio: 16 / 10; border-radius: 4px; background: #1F2A6B; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span style="font-family: 'Pinyon Script', cursive; font-size: 64px; color: #F4F0E6">Briefwise</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 0 4px">
+<span style="font-family: Caveat, cursive; font-size: 32px; font-weight: 700; line-height: 1.1">Briefwise AI</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5A607E; white-space: nowrap">AI product</span>
+</div>
+<p style="margin: 0; padding: 0 4px; font-size: 15px; color: #4A5070">Turns vague project briefs into structured requirements, risks and stakeholder questions with Gemini. Versioned analyses, Markdown and CSV export, 106 tests.</p>
+<p style="margin: 0; padding: 0 4px; font-family: Caveat, cursive; font-size: 21px; line-height: 1.2; color: #3D4466">Next.js · Express · Prisma · PostgreSQL · Gemini</p>
+</a>
+
+<a href="https://github.com/LAVROV6/SECURE-HR-PAYROLL" class="card drop" style="display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 20px; background: #FFFDF7; border-radius: 6px; box-shadow: 0 1px 0 #E2DBC9, 0 14px 30px rgba(31,42,107,0.10); text-decoration: none; color: #1F2A6B; transform: rotate(-0.6deg)">
+<div style="aspect-ratio: 16 / 10; border-radius: 4px; background: #15151A; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span style="font-family: 'Pinyon Script', cursive; font-size: 64px; color: #C9A24A">Secure</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 0 4px">
+<span style="font-family: Caveat, cursive; font-size: 32px; font-weight: 700; line-height: 1.1">Secure HR & Payroll</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5A607E; white-space: nowrap">Security</span>
+</div>
+<p style="margin: 0; padding: 0 4px; font-size: 15px; color: #4A5070">University staff and payroll system with role-based access, Argon2id passwords, AES-256-GCM encrypted columns, RSA-signed requests and an append-only audit log.</p>
+<p style="margin: 0; padding: 0 4px; font-family: Caveat, cursive; font-size: 21px; line-height: 1.2; color: #3D4466">FastAPI · React · MySQL · WebCrypto</p>
+</a>
+
+<a href="https://github.com/LAVROV6/CHOOSE_YOUR_OWN_ADVENTURE" class="card drop" style="display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 20px; background: #FFFDF7; border-radius: 6px; box-shadow: 0 1px 0 #E2DBC9, 0 14px 30px rgba(31,42,107,0.10); text-decoration: none; color: #1F2A6B; transform: rotate(0.8deg)">
+<div style="aspect-ratio: 16 / 10; border-radius: 4px; background: #E5E9D8; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span style="font-family: 'Pinyon Script', cursive; font-size: 64px; color: #1F2A6B">Adventure</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 0 4px">
+<span style="font-family: Caveat, cursive; font-size: 32px; font-weight: 700; line-height: 1.1">Choose Your Own Adventure</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5A607E; white-space: nowrap">AI game</span>
+</div>
+<p style="margin: 0; padding: 0 4px; font-size: 15px; color: #4A5070">Type a theme and an LLM writes a branching story with winning and losing endings, validated and self-repaired, then played one choice at a time.</p>
+<p style="margin: 0; padding: 0 4px; font-family: Caveat, cursive; font-size: 21px; line-height: 1.2; color: #3D4466">FastAPI · LangChain · OpenAI · React</p>
+</a>
+
+<a href="https://github.com/LAVROV6/SPA-WEBSITE" class="card drop" style="display: flex; flex-direction: column; gap: 14px; padding: 14px 14px 20px; background: #FFFDF7; border-radius: 6px; box-shadow: 0 1px 0 #E2DBC9, 0 14px 30px rgba(31,42,107,0.10); text-decoration: none; color: #1F2A6B; transform: rotate(-1deg)">
+<div style="aspect-ratio: 16 / 10; border-radius: 4px; background: #DCE6E4; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<span style="font-family: 'Pinyon Script', cursive; font-size: 64px; color: #1F2A6B">Aria</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 0 4px">
+<span style="font-family: Caveat, cursive; font-size: 32px; font-weight: 700; line-height: 1.1">Aria Spa & Wellness</span>
+<span style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #5A607E; white-space: nowrap">Website</span>
+</div>
+<p style="margin: 0; padding: 0 4px; font-size: 15px; color: #4A5070">Booking site for a day spa with live Google Calendar availability and a grounded Gemini front-desk chatbot. Runs in demo mode without keys.</p>
+<p style="margin: 0; padding: 0 4px; font-family: Caveat, cursive; font-size: 21px; line-height: 1.2; color: #3D4466">Next.js · TypeScript · Google Calendar · Gemini</p>
+</a>
+
+</div>
+</section>
+
+
+<section id="contact" style="max-width: 1000px; margin: 0 auto; padding: 96px 24px 120px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #5A607E">contact</p>
+<h2 class="write" style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: clamp(52px, 7vw, 92px); line-height: 1.05; color: #1F2A6B">Got an idea?<br>Let's put it on paper.</h2>
+<svg aria-hidden="true" width="320" height="28" viewBox="0 0 320 28" style="max-width: 80%; margin-top: -10px; color: #1F2A6B"><path class="draw" pathLength="1" d="M6 18 C60 6 110 26 160 14 C210 4 250 24 314 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+<a href="https://github.com/LAVROV6" style="margin-top: 12px; padding: 16px 30px; background: #15151A; color: #F4F0E6; border-radius: 999px; text-decoration: none; font-weight: 600">Say hi to Nicolas ↗</a>
+<div style="display: flex; gap: 24px; font-family: Caveat, cursive; font-size: 26px">
+<a href="https://github.com/LAVROV6">GitHub</a>
+</div>
+</section>
+</main>
+
+<footer style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: #5A607E">
+<span>© 2026 Nicolas Sawitko. Drafted in ink, built in code.</span>
+<a href="#top" style="color: #5A607E">Back to top ↑</a>
+</footer>
+</div>
+</body>
+</html>
